@@ -6,7 +6,6 @@
 //
 
 import SwiftUI
-import SwiftData
 import AVFoundation
 
 enum AppView {
@@ -42,6 +41,5 @@ struct ColorGameApp: App {
                 SoundController.shared.playMusic(file: "bgMusic0")
             }
         }
-        .modelContainer(for: UserData.self)
     }
 }
